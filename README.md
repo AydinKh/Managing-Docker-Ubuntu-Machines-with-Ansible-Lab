@@ -12,7 +12,7 @@ In this lab you create two Ubuntu containers (`m1` and `m2`) on Docker, turn the
 
 ## Topology
 
-![Network topology: Ansible host, docker0 bridge, containers m1 and m2](images/ansible_docker_topology.svg)
+![Network topology: Ansible host, docker0 bridge, containers m1 and m2](./ansible_docker_topology.svg)
 
 | Machine | Role | IP address |
 |---------|------|------------|
